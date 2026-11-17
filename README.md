@@ -20,7 +20,9 @@ Keep research files in the separate private research workspace. The public produ
 
 ## Editing
 
-- `index.html`: copy, navigation, contact email, and abstract conceptual illustration.
+- `index.html`: company homepage, navigation, contact email, and conceptual illustration.
+- `ai-key.html` and `product.css`: public AI Key product page and planned developer workflow.
+- `assets/ai-key-concept.jpg`: concept rendering supplied in the product card.
 - `styles.css`: responsive layout, typography, and colors.
 - `assets/dada-walrus.svg`: full supplied badge, retained for the favicon and sharing metadata.
 - `favicon.ico`, `apple-touch-icon.png`, and `assets/favicon-*.png`: browser and mobile icon fallbacks, derived from the full badge.

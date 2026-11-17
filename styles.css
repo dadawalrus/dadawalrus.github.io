@@ -75,3 +75,5 @@ body{background:var(--bg)}
 @keyframes hand-radiate{0%,12%{opacity:0;stroke-dashoffset:6}35%{opacity:1;stroke-dashoffset:0}75%,100%{opacity:0;stroke-dashoffset:-6}}
 .local-scene .compute-indicator{transform:none}
 @keyframes inference-indicator{0%,35%{opacity:0}40%,73%{opacity:1}78%,100%{opacity:0}}
+
+.product-link{display:inline-flex;align-items:center;gap:30px;margin-top:25px;padding-bottom:7px;border-bottom:1px solid #698397;font-size:14px}.product-link span{color:var(--orange)}.product-link:hover{color:var(--orange);border-color:var(--orange)}
