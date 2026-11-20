@@ -7,7 +7,7 @@
   <title>AI Key — Dada Walrus</title>
   <meta name="description" content="Dada Walrus is developing AI Key, a USB-C accelerator concept for local AI inference. Currently in pre-silicon research and development.">
   <meta property="og:title" content="AI Key — Dada Walrus">
-  <meta property="og:description" content="A USB-C accelerator and planned developer tools for local AI inference. Currently in pre-silicon research and development.">
+  <meta property="og:description" content="A USB-C accelerator concept for local AI inference. Currently in pre-silicon research and development.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dadawalrus.github.io/ai-key.html">
   <meta property="og:image" content="https://dadawalrus.github.io/assets/ai-key-concept.jpg">
@@ -37,7 +37,7 @@
         <h1 class="pk-title" id="product-name">AI <span>Key.</span></h1>
         <p class="pk-tagline">Unlock local inference.</p>
         <p class="pk-description">We’re developing a USB-C accelerator and supporting software for running capable AI models on computers you own.</p>
-        <a class="pk-explore" href="#developer-tools">Explore the developer tools <span aria-hidden="true">↓</span></a>
+        <a class="pk-explore" href="#development">See development status <span aria-hidden="true">↓</span></a>
       </div>
       <figure class="pk-product">
         <img src="assets/ai-key-concept.jpg" alt="Concept rendering of a compact navy AI Key with a USB-C connector and orange accent." width="1200" height="1200" fetchpriority="high">
@@ -46,26 +46,14 @@
     </div>
     <dl class="pk-features">
       <div><dt>Local computing</dt><dd>Dedicated inference hardware that connects directly to your computer.</dd></div>
-      <div><dt>Tools for developers</dt><dd>A planned suite for compatibility checks, virtual-device testing, and model packaging.</dd></div>
       <div><dt>Model protection</dt><dd>Research toward local deployment of licensed models while protecting their weights.</dd></div>
     </dl>
   </article>
-  <section class="pk-tools" id="developer-tools" aria-labelledby="tools-title">
-    <p class="eyebrow pk-label">Planned developer suite</p>
-    <div class="pk-section-grid"><h2 id="tools-title">Develop for<br>AI Key.</h2><div><p class="lead">Prepare models before the hardware arrives.</p><p>We plan to give developers a way to check model compatibility, test against virtual device profiles, and prepare models for deployment on AI Key.</p><p>The tools are intended to help developers explore workloads during hardware development, while helping us understand what the platform needs to support.</p></div></div>
-    <ol class="pk-workflow" aria-label="Planned development workflow">
-      <li><span class="pk-step">01</span><h3>Prepare a model</h3><p>Bring a model you own or have permission to use.</p></li>
-      <li><span class="pk-step">02</span><h3>Check compatibility</h3><p>Understand whether it fits a supported target profile.</p></li>
-      <li><span class="pk-step">03</span><h3>Test virtually</h3><p>Explore its behavior against a virtual AI Key device.</p></li>
-      <li><span class="pk-step">04</span><h3>Package for AI Key</h3><p>Prepare a versioned model package for deployment.</p></li>
-    </ol>
-    <p class="pk-tools-note">This is a planned workflow. Virtual testing will have defined limits and will not replace validation on physical hardware.</p>
-  </section>
-  <section class="pk-development" aria-labelledby="stage-title">
+  <section class="pk-development" id="development" aria-labelledby="stage-title">
     <div><p class="eyebrow pk-label">Current stage</p><h2 id="stage-title">Pre-silicon research<br>&amp; development.</h2></div>
-    <div><p>AI Key is in research and development. Current work focuses on architecture studies, model validation, and hardware design, with physical FPGA testing as the next major milestone.</p><p>The developer suite is planned. Performance, availability, and final product specifications have not been established.</p></div>
+    <div><p>AI Key is in research and development. Current work focuses on architecture studies, model validation, and hardware design, with physical FPGA testing as the next major milestone.</p><p>Performance, availability, and final product specifications have not been established.</p></div>
   </section>
-  <section class="pk-contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow pk-label">Engineering · Research · Investment</p><h2 id="contact-title">Contact Dada Walrus.</h2><p>Interested in AI Key or developing for the platform? We’d like to hear about your work.</p></div><a class="button" href="mailto:dadawalrus.labs@gmail.com">Email Dada Walrus <span aria-hidden="true">↗</span></a></section>
+  <section class="pk-contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow pk-label">Engineering · Research · Investment</p><h2 id="contact-title">Contact Dada Walrus.</h2><p>For questions about AI Key, research collaborations, or investment inquiries, email us.</p></div><a class="button" href="mailto:dadawalrus.labs@gmail.com">Email Dada Walrus <span aria-hidden="true">↗</span></a></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="index.html"><img class="brand-hand" src="assets/hand.svg?v=3" width="30" height="44" alt=""><img class="brand-wordmark" src="assets/wordmark.svg?v=3" width="175" height="28" alt="Dada Walrus"></a><span>Bring Computing Home.</span><p>© <span id="year">2026</span> Dada Walrus</p></footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
